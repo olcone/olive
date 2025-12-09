@@ -1,0 +1,24 @@
+Connection: close
+Content-Length: 4035
+Server: GitHub.com
+Content-Type: audio/ogg
+x-origin-cache: HIT
+Last-Modified: Wed, 30 Jul 2025 00:35:46 GMT
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31556952
+ETag: "688968e2-fc3"
+expires: Tue, 09 Dec 2025 06:13:21 GMT
+Cache-Control: max-age=600
+x-proxy-cache: MISS
+X-GitHub-Request-Id: 0FD8:22F507:54E401:55CEC2:6937BBA9
+Accept-Ranges: bytes
+Age: 0
+Date: Tue, 09 Dec 2025 09:29:32 GMT
+Via: 1.1 varnish
+X-Served-By: cache-icn1450046-ICN
+X-Cache: HIT
+X-Cache-Hits: 0
+X-Timer: S1765272572.469711,VS0,VE226
+Vary: Accept-Encoding
+X-Fastly-Request-ID: 115f8ddd81479c03aa45e8e121fce7e964f37d5e
+
